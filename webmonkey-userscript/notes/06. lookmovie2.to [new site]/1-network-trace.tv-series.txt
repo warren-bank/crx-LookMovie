@@ -1,0 +1,631 @@
+--------------------------------------------------------------------------------
+
+https://www.lookmovie2.to/shows/view/1405819-bully-beatdown-2009
+https://www.lookmovie2.to/shows/play/1405819-bully-beatdown-2009?s=3&e=1
+
+notes:
+======
+* the "/view/" page lists all episodes in series
+* clicking on an episode in this list directly links to the "/play/" page
+
+--------------------------------------------------------------------------------
+
+interesting network requests in devtools:
+=========================================
+
+https://lmscript.xyz/v2/shows/view?slug=1405819-bully-beatdown-2009&expand=related,cast,episodes,last-played,in-favorites,in-watch-later
+
+https://lmscript.xyz/v2/episodes/view?id=455703&expand=streams,watch-history,subtitles
+
+--------------------------------------------------------------------------------
+
+https://lmscript.xyz/v2/shows/view?slug=1405819-bully-beatdown-2009&expand=related,cast,episodes,last-played,in-favorites,in-watch-later
+
+{
+  "id": 51119,
+  "title": "Bully Beatdown",
+  "description": "Bully Beatdown was an American reality television series created by Mark Burnett which airs on MTV. In each episode, show host Jason \"Mayhem\" Miller challenged bullies to fight against a professional mixed martial artist for a chance to win $10,000. The money they got depended on their performance against their opponent, with any money they didn't win going to the bully's victims. If the bully managed to submit or knock out the martial artist at any time, they won a $5000 bonus.",
+  "year": 2009,
+  "first_air_date": "2009-03-22 00:00:00",
+  "poster": {
+    "w100": "https://lmscript.xyz/images/p/w100/a2822780356963d25a051e0974e272fb.webp",
+    "w200": "https://lmscript.xyz/images/p/w200/a2822780356963d25a051e0974e272fb.webp",
+    "w300": "https://lmscript.xyz/images/p/w300/a2822780356963d25a051e0974e272fb.webp",
+    "w400": "https://lmscript.xyz/images/p/w400/a2822780356963d25a051e0974e272fb.webp",
+    "w500": "https://lmscript.xyz/images/p/w500/a2822780356963d25a051e0974e272fb.webp",
+    "w750": "https://lmscript.xyz/images/p/w750/a2822780356963d25a051e0974e272fb.webp"
+  },
+  "backdrop": [],
+  "logo": "",
+  "link": "https://lmscript.xyz/v2/shows/view?id=51119",
+  "original_lang": "en",
+  "country": "",
+  "imdb_id": "tt1405819",
+  "imdb_rating": 6.5,
+  "created_at": "2026-09-07 16:41:48",
+  "updated_at": "2026-09-07 16:41:50",
+  "duration": null,
+  "homepage": "http://www.mtv.com/ontv/dyn/bully_beatdown/series.jhtml",
+  "youtube": null,
+  "slug": "1405819-bully-beatdown-2009",
+  "quality_label": "FullHD",
+  "qualities": ["SD", "HD", "FHD"],
+  "original_title": "Original title placeholder",
+  "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+  "genres": [{
+    "id": 10764,
+    "title": "Reality"
+  }],
+  "in_production": 0,
+  "date_added": "2026-09-07 16:41:50",
+  "latest_episode_number": "7",
+  "latest_season_number": "3",
+  "latest_episode_id": "455697",
+  "latest_episode_air_date": "2010-12-23",
+  "resource_type": "show",
+  "episodes": [{
+    "id": 455685,
+    "id_shows": 51119,
+    "air_date": "2009-09-10",
+    "create_at": "2026-09-07 16:41:48",
+    "updated_at": "2026-09-07 16:41:48",
+    "title": "Wes: The Meat-Stick Bully",
+    "description": "Chris is being picked on by Wes, a self-proclaimed \"meat-stick\", hockey player from Texas. So, Mayhem Miller sets up a bout between \"The Meat-Stick\" and a pro fighter to settle the score.",
+    "still_path": "",
+    "season": 2,
+    "episode": 5
+  }, {
+    "id": 455687,
+    "id_shows": 51119,
+    "air_date": "2009-09-17",
+    "create_at": "2026-09-07 16:41:56",
+    "updated_at": "2026-09-07 16:41:56",
+    "title": "Colt: Nebraska Badass",
+    "description": "DJ Timmy recruits Mayhem Miller to solve his bully problem... Colt, a tough-talking redneck from Nebraska.",
+    "still_path": "",
+    "season": 2,
+    "episode": 6
+  }, {
+    "id": 455691,
+    "id_shows": 51119,
+    "air_date": "2009-09-24",
+    "create_at": "2026-09-07 16:45:27",
+    "updated_at": "2026-09-07 16:45:27",
+    "title": "Garret: The Psycho Nut-Job",
+    "description": "Mayhem Miller brings in NFL-player turned Pro MMA fighter Michael Westbrook to help victims Nicholos and Eric. How will Westbrook handle Garrett, the craziest bully ever?",
+    "still_path": "",
+    "season": 2,
+    "episode": 7
+  }, {
+    "id": 455693,
+    "id_shows": 51119,
+    "air_date": "2009-10-01",
+    "create_at": "2026-09-07 16:46:47",
+    "updated_at": "2026-09-07 16:46:47",
+    "title": "Emil: The Beefy Barbarian Bully",
+    "description": "Emil, the bully puts the Ass in Assyrian, by making life hell for his victims Anthony and Mo. So, Mayhem Miller brings in an MMA fighter to beat this bully",
+    "still_path": "",
+    "season": 2,
+    "episode": 8
+  }, {
+    "id": 455697,
+    "id_shows": 51119,
+    "air_date": "2010-12-23",
+    "create_at": "2026-09-07 16:47:34",
+    "updated_at": "2026-09-07 16:47:34",
+    "title": "Bring Out the Boar",
+    "description": "Bully Jordan is a high school jock and the son of a cop. Such a lethal combination makes life miserable for twins Austin and Micah. Mayhem Miller has a solution to their problem.",
+    "still_path": "",
+    "season": 3,
+    "episode": 7
+  }, {
+    "id": 455699,
+    "id_shows": 51119,
+    "air_date": "2009-09-03",
+    "create_at": "2026-09-07 16:48:39",
+    "updated_at": "2026-09-07 16:48:39",
+    "title": "Nathan: The Big Nasty",
+    "description": "6' 4\", 280 pound bully Nathan thinks he runs things in his home town, until Mayhem Miller imports MMA superstar Andrei \"The Pit Bull\" Arlovski to bring this bully down to size.",
+    "still_path": "",
+    "season": 2,
+    "episode": 4
+  }, {
+    "id": 455701,
+    "id_shows": 51119,
+    "air_date": "2010-11-18",
+    "create_at": "2026-09-07 16:52:12",
+    "updated_at": "2026-09-07 16:52:12",
+    "title": "Two Girls, One Cage",
+    "description": "For the first time in Bully Beatdown history a female bully receives a beatdown. Her name is Amanda and she's has been picking on Keiko for years. Mayhem Miller comes to her rescue.",
+    "still_path": "",
+    "season": 3,
+    "episode": 3
+  }, {
+    "id": 455703,
+    "id_shows": 51119,
+    "air_date": "2010-11-04",
+    "create_at": "2026-09-07 16:52:47",
+    "updated_at": "2026-09-07 16:52:47",
+    "title": "Get the Poison Out",
+    "description": "Bully Andy is such a nightmare, that Jason \"Mayhem\" Miller decides to take matters into his own hands. He gives Andy a well-deserved beatdown. Personally.",
+    "still_path": "",
+    "season": 3,
+    "episode": 1
+  }, {
+    "id": 455705,
+    "id_shows": 51119,
+    "air_date": "2010-12-09",
+    "create_at": "2026-09-07 16:53:11",
+    "updated_at": "2026-09-07 16:53:11",
+    "title": "Hair Today, Gone Tomorrow",
+    "description": "Mayhem Miller has a side-bet with Bully Kevin. Not only does Kevin sport the world's most over-the-top pompadour hairstyle, but he's willing to put his hair where his mouth is. if he loses the fight, he's agreed to let Miller cut his precious hair.",
+    "still_path": "",
+    "season": 3,
+    "episode": 5
+  }, {
+    "id": 455707,
+    "id_shows": 51119,
+    "air_date": "2009-08-13",
+    "create_at": "2026-09-07 16:54:38",
+    "updated_at": "2026-09-07 16:54:38",
+    "title": "Brandon: The Arm-Breaking Bully",
+    "description": "Former high school bully, Brandon, thinks he defines the line between the weak and the strong. That is, until Mayhem Miller brings in MMA champion Eddie Alvarez to teach him a lesson... Bully Beatdown-style.",
+    "still_path": "",
+    "season": 2,
+    "episode": 1
+  }, {
+    "id": 455709,
+    "id_shows": 51119,
+    "air_date": "2010-11-11",
+    "create_at": "2026-09-07 16:55:15",
+    "updated_at": "2026-09-07 16:55:15",
+    "title": "The Truck Stops Here",
+    "description": "Bully Nick calls himself The Truck. He is a singer in a death metal band, and makes life miserable for his victims Chris and Blair. Mayhem Miller brings in legendary MMA fighter, Jeremy Horn to stop the truck once and for all.",
+    "still_path": "",
+    "season": 3,
+    "episode": 2
+  }, {
+    "id": 455711,
+    "id_shows": 51119,
+    "air_date": "2009-04-05",
+    "create_at": "2026-09-07 16:55:39",
+    "updated_at": "2026-09-07 16:55:39",
+    "title": "Christian: The Angry Couch Potato",
+    "description": "Christian is a nasty neighborhood bully whose three favorite things are; watching TV, playing video games, and beating people up.  Two of his favorite victims, Brian and Cameron, enlist the help of Mayhem who tests Christian's toughness by putting him in the cage with Conor \"Hurricane\" Heun.",
+    "still_path": "",
+    "season": 1,
+    "episode": 3
+  }, {
+    "id": 455713,
+    "id_shows": 51119,
+    "air_date": "2009-03-29",
+    "create_at": "2026-09-07 16:55:55",
+    "updated_at": "2026-09-07 16:55:55",
+    "title": "Vince: The Roommate From Hell",
+    "description": "Vince is 6'7\" tall and is known as the roommate from hell. Former NFL star and current MMA fighter, Michael Westbrook, comes to serve up the eviction notice as both current and former roommates explain what a abusive bully he is. Time for payback.",
+    "still_path": "",
+    "season": 1,
+    "episode": 2
+  }, {
+    "id": 455715,
+    "id_shows": 51119,
+    "air_date": "2010-12-02",
+    "create_at": "2026-09-07 16:57:08",
+    "updated_at": "2026-09-07 16:57:08",
+    "title": "The Royal Rumble",
+    "description": "Even the world of Bullies has to have a king, and that title goes to Bully Evermont. He calls himself \"The King.\" He's short, he's chubby, he's untalented, but can he fight? Mayhem Miller puts him to the test.",
+    "still_path": "",
+    "season": 3,
+    "episode": 4
+  }, {
+    "id": 455717,
+    "id_shows": 51119,
+    "air_date": "2009-08-13",
+    "create_at": "2026-09-07 16:57:38",
+    "updated_at": "2026-09-07 16:57:39",
+    "title": "Jason: The Pretty-Boy Bully",
+    "description": "Victims Josh and Brett recruit Mayhem Miller to avenge years of abuse, and an atomic wedgie. Bully Jason finds out the hard way that it takes more than looks to survive in the cage.",
+    "still_path": "",
+    "season": 2,
+    "episode": 2
+  }, {
+    "id": 455719,
+    "id_shows": 51119,
+    "air_date": "2009-08-27",
+    "create_at": "2026-09-07 16:58:10",
+    "updated_at": "2026-09-07 16:58:11",
+    "title": "Randall: The Lyrical MC",
+    "description": "Bully Randall thinks he's a rapper, likes to call himself Bac-Dizzle, and makes life a living hell for Jefferson. Until Mayhem Miller unleashes MMA super-star Jake Shields on him, to show Randall what it's really like to get picked on.",
+    "still_path": "",
+    "season": 2,
+    "episode": 3
+  }, {
+    "id": 455721,
+    "id_shows": 51119,
+    "air_date": "2010-12-16",
+    "create_at": "2026-09-07 16:58:18",
+    "updated_at": "2026-09-07 16:58:18",
+    "title": "Creatine Rage",
+    "description": "Bully Mike is a pint-sized gym rat. He spends six days a week pumping iron, and seven days a week picking on Lorenzo and Joey. Mayhem Miller brings in MMA superstar Eddie Alvarez to beat Mike down.",
+    "still_path": "",
+    "season": 3,
+    "episode": 6
+  }, {
+    "id": 455723,
+    "id_shows": 51119,
+    "air_date": "2009-03-22",
+    "create_at": "2026-09-07 17:00:48",
+    "updated_at": "2026-09-07 17:00:49",
+    "title": "Ryan: The Family Favorite",
+    "description": "Mayhem Miller comes to the rescue of Alan, by putting Tony 'The Gun' Bonello in the cage with brother-bully Ryan for a little family therapy Bully Beatdown style.",
+    "still_path": "",
+    "season": 1,
+    "episode": 1
+  }, {
+    "id": 455725,
+    "id_shows": 51119,
+    "air_date": "2009-04-12",
+    "create_at": "2026-09-07 17:00:59",
+    "updated_at": "2026-09-07 17:00:59",
+    "title": "Jonathan: The Rollerblade Bully",
+    "description": "Jonathan calls himself \"an extreme in-line skater\", but almost everyone else calls him \"an extreme pain-in-the-ass\". He thinks it's his right to pick on the weaker guys in his neighborhood, so Mayhem Miller brings in MMA fighter Jake Shields to teach this bully a lesson.",
+    "still_path": "",
+    "season": 1,
+    "episode": 4
+  }, {
+    "id": 455727,
+    "id_shows": 51119,
+    "air_date": "2009-04-26",
+    "create_at": "2026-09-07 17:01:39",
+    "updated_at": "2026-09-07 17:01:39",
+    "title": "Dennis: The Neighborhood Menace",
+    "description": "Dennis is more than just a menace... He's a beefed-up bully who has been punking Stan and Andrey for years, leaving them bruised, scarred, and scared. Mayhem Miller calls upon Thomas \"Wildman\" Denny to help Stan and Andrey and put an end to Dennis' bullying ways.",
+    "still_path": "",
+    "season": 1,
+    "episode": 6
+  }, {
+    "id": 455729,
+    "id_shows": 51119,
+    "air_date": "2009-04-19",
+    "create_at": "2026-09-07 17:03:49",
+    "updated_at": "2026-09-07 17:03:49",
+    "title": "Eriq: The Bum Rapper",
+    "description": "Eriq is a wannabe rapper with a bad attitude and he makes life miserable for his ex-girlfriend, Linda. He totaled her car, and beats up her new boyfriends. Mayhem Miller offers $10k to settle things in the cage with MMA fighter, John Murphy.",
+    "still_path": "",
+    "season": 1,
+    "episode": 5
+  }, {
+    "id": 455731,
+    "id_shows": 51119,
+    "air_date": "2009-05-11",
+    "create_at": "2026-09-07 17:06:16",
+    "updated_at": "2026-09-07 17:06:16",
+    "title": "James: The Boss's Son",
+    "description": "A bully victim receives help with a bully who is the boss's son.",
+    "still_path": "",
+    "season": 1,
+    "episode": 8
+  }],
+  "related": [{
+    "id": 599,
+    "title": "The Ultimate Fighter",
+    "description": "The next generation of UFC stars are produced in an intense elimination tournament that separates the contenders from the pretenders.",
+    "year": 2005,
+    "first_air_date": "2005-01-17 00:00:00",
+    "poster": {
+      "w100": "https://lmscript.xyz/images/p/w100/402d1fc6738791b1031ff986762e5179.webp",
+      "w200": "https://lmscript.xyz/images/p/w200/402d1fc6738791b1031ff986762e5179.webp",
+      "w300": "https://lmscript.xyz/images/p/w300/402d1fc6738791b1031ff986762e5179.webp",
+      "w400": "https://lmscript.xyz/images/p/w400/402d1fc6738791b1031ff986762e5179.webp",
+      "w500": "https://lmscript.xyz/images/p/w500/402d1fc6738791b1031ff986762e5179.webp",
+      "w750": "https://lmscript.xyz/images/p/w750/402d1fc6738791b1031ff986762e5179.webp"
+    },
+    "backdrop": {
+      "w342": "https://lmscript.xyz/images/b/w342/ecf6f350287154633ce9045ba02974f2.webp",
+      "w780": "https://lmscript.xyz/images/b/w780/ecf6f350287154633ce9045ba02974f2.webp",
+      "w1280": "https://lmscript.xyz/images/b/w1280/ecf6f350287154633ce9045ba02974f2.webp"
+    },
+    "logo": "",
+    "link": "https://lmscript.xyz/v2/shows/view?id=599",
+    "original_lang": "en",
+    "country": "US",
+    "imdb_id": "tt0445912",
+    "imdb_rating": 7.8,
+    "created_at": "2022-06-20 13:59:21",
+    "updated_at": "2026-09-27 12:34:48",
+    "duration": null,
+    "homepage": "https://www.paramountplus.com/shows/the-ultimate-fighter",
+    "youtube": "45Wz29nTe74",
+    "slug": "0445912-the-ultimate-fighter-2005",
+    "quality_label": "FullHD",
+    "qualities": ["SD", "HD", "FHD"],
+    "original_title": "Original title placeholder",
+    "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+    "genres": [{
+      "id": 10764,
+      "title": "Reality"
+    }],
+    "in_production": 1,
+    "date_added": "2026-09-27 12:34:48",
+    "latest_episode_number": null,
+    "latest_season_number": null,
+    "latest_episode_id": null,
+    "latest_episode_air_date": null,
+    "resource_type": "show"
+  }, {
+    "id": 43732,
+    "title": "Kung Fu: The Legend Continues",
+    "description": "Like his legendary namesake, Kwai Chang Caine is a warrior monk, operating a Shaolin temple in Northern California. After an evil priest, Tan, destroys the temple, Caine and his young son, Peter each believe the other has perished. The two embark on very different paths -- Caine wanders the Earth, while Peter is a cop. When fate brings the two together, they work to overcome their differing philosophies to battle Tan, and then to help the innocent and bring justice to the new Wild West -- 90s urban America.",
+    "year": 1993,
+    "first_air_date": "1993-01-27 00:00:00",
+    "poster": {
+      "w100": "https://lmscript.xyz/images/p/w100/593c466b9b7e1a68cb5f5ba68f4fa056.webp",
+      "w200": "https://lmscript.xyz/images/p/w200/593c466b9b7e1a68cb5f5ba68f4fa056.webp",
+      "w300": "https://lmscript.xyz/images/p/w300/593c466b9b7e1a68cb5f5ba68f4fa056.webp",
+      "w400": "https://lmscript.xyz/images/p/w400/593c466b9b7e1a68cb5f5ba68f4fa056.webp",
+      "w500": "https://lmscript.xyz/images/p/w500/593c466b9b7e1a68cb5f5ba68f4fa056.webp",
+      "w750": "https://lmscript.xyz/images/p/w750/593c466b9b7e1a68cb5f5ba68f4fa056.webp"
+    },
+    "backdrop": {
+      "w342": "https://lmscript.xyz/images/b/w342/cbbf87fddbe47b9e27db404119e35334.webp",
+      "w780": "https://lmscript.xyz/images/b/w780/cbbf87fddbe47b9e27db404119e35334.webp",
+      "w1280": "https://lmscript.xyz/images/b/w1280/cbbf87fddbe47b9e27db404119e35334.webp"
+    },
+    "logo": "",
+    "link": "https://lmscript.xyz/v2/shows/view?id=43732",
+    "original_lang": "en",
+    "country": "",
+    "imdb_id": "tt0103460",
+    "imdb_rating": 6.5,
+    "created_at": "2025-03-09 13:43:41",
+    "updated_at": "2025-07-02 21:35:53",
+    "duration": null,
+    "homepage": "",
+    "youtube": "kRGnvRLiQuA",
+    "slug": "0103460-kung-fu-the-legend-continues-1993",
+    "quality_label": "FullHD",
+    "qualities": ["SD", "HD", "FHD"],
+    "original_title": "Original title placeholder",
+    "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+    "genres": [{
+      "id": 10759,
+      "title": "Action & Adventure"
+    }, {
+      "id": 18,
+      "title": "Drama"
+    }],
+    "in_production": 0,
+    "date_added": "2025-07-02 21:35:53",
+    "latest_episode_number": null,
+    "latest_season_number": null,
+    "latest_episode_id": null,
+    "latest_episode_air_date": null,
+    "resource_type": "show"
+  }, {
+    "id": 50613,
+    "title": "Dragon Ball Z Kai",
+    "description": "Rejoin Goku and his friends in a series of cosmic battles! Toei has redubbed, recut, and cleaned up the animation of the original 1989 animated series. The show's story arc has been refined to better follow the comic book series on which it is based. The show also features a new opening and ending. In the series, martial artist Goku, and his various friends, battle increasingly powerful enemies to defend the world against evil. Can Earth's defender defeat demons, aliens, and other villains?",
+    "year": 2009,
+    "first_air_date": "2009-04-05 00:00:00",
+    "poster": {
+      "w100": "https://lmscript.xyz/images/p/w100/8c5837b73add255b937094806fbeef0d.webp",
+      "w200": "https://lmscript.xyz/images/p/w200/8c5837b73add255b937094806fbeef0d.webp",
+      "w300": "https://lmscript.xyz/images/p/w300/8c5837b73add255b937094806fbeef0d.webp",
+      "w400": "https://lmscript.xyz/images/p/w400/8c5837b73add255b937094806fbeef0d.webp",
+      "w500": "https://lmscript.xyz/images/p/w500/8c5837b73add255b937094806fbeef0d.webp",
+      "w750": "https://lmscript.xyz/images/p/w750/8c5837b73add255b937094806fbeef0d.webp"
+    },
+    "backdrop": {
+      "w342": "https://lmscript.xyz/images/b/w342/5832530546d1694cc0b8903be519f51e.webp",
+      "w780": "https://lmscript.xyz/images/b/w780/5832530546d1694cc0b8903be519f51e.webp",
+      "w1280": "https://lmscript.xyz/images/b/w1280/5832530546d1694cc0b8903be519f51e.webp"
+    },
+    "logo": "",
+    "link": "https://lmscript.xyz/v2/shows/view?id=50613",
+    "original_lang": "ja",
+    "country": "JP",
+    "imdb_id": "tt1409055",
+    "imdb_rating": 8.3,
+    "created_at": "2026-07-10 03:07:04",
+    "updated_at": "2026-08-26 16:03:02",
+    "duration": null,
+    "homepage": "http://www.toei-anim.co.jp/tv/dragon_kai/",
+    "youtube": "cUq5HHbu1Lw",
+    "slug": "1409055-dragon-ball-z-kai-2009",
+    "quality_label": "FullHD",
+    "qualities": ["SD", "HD", "FHD"],
+    "original_title": "Original title placeholder",
+    "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+    "genres": [{
+      "id": 10765,
+      "title": "Sci-Fi & Fantasy"
+    }, {
+      "id": 16,
+      "title": "Animation"
+    }, {
+      "id": 10759,
+      "title": "Action & Adventure"
+    }, {
+      "id": 35,
+      "title": "Comedy"
+    }],
+    "in_production": 0,
+    "date_added": "2026-08-26 16:03:02",
+    "latest_episode_number": null,
+    "latest_season_number": null,
+    "latest_episode_id": null,
+    "latest_episode_air_date": null,
+    "resource_type": "show"
+  }, {
+    "id": 28273,
+    "title": "Darklands",
+    "description": "Gangland crime drama set in small-town Ireland. Damien, a young MMA fighter with dreams of escaping his tough neighbourhood, is held back by his struggling family and his brother Wes's involvement with the local drug gang. On the eve of a big fight, a major drug deal goes wrong and Wes goes missing, events which drag Damien into a dangerous new world potentially fraught with violence and even murder.",
+    "year": 2019,
+    "first_air_date": "2019-10-07 00:00:00",
+    "poster": {
+      "w100": "https://lmscript.xyz/images/p/w100/d4c3d2f119021ce70b1895e12eb60d89.webp",
+      "w200": "https://lmscript.xyz/images/p/w200/d4c3d2f119021ce70b1895e12eb60d89.webp",
+      "w300": "https://lmscript.xyz/images/p/w300/d4c3d2f119021ce70b1895e12eb60d89.webp",
+      "w400": "https://lmscript.xyz/images/p/w400/d4c3d2f119021ce70b1895e12eb60d89.webp",
+      "w500": "https://lmscript.xyz/images/p/w500/d4c3d2f119021ce70b1895e12eb60d89.webp",
+      "w750": "https://lmscript.xyz/images/p/w750/d4c3d2f119021ce70b1895e12eb60d89.webp"
+    },
+    "backdrop": {
+      "w342": "https://lmscript.xyz/images/b/w342/ca1ee2178304a7f0d83443979c1e3235.webp",
+      "w780": "https://lmscript.xyz/images/b/w780/ca1ee2178304a7f0d83443979c1e3235.webp",
+      "w1280": "https://lmscript.xyz/images/b/w1280/ca1ee2178304a7f0d83443979c1e3235.webp"
+    },
+    "logo": "",
+    "link": "https://lmscript.xyz/v2/shows/view?id=28273",
+    "original_lang": "en",
+    "country": "",
+    "imdb_id": "tt7390284",
+    "imdb_rating": 5.9,
+    "created_at": "2023-07-07 00:20:04",
+    "updated_at": "2026-07-01 23:23:04",
+    "duration": null,
+    "homepage": "",
+    "youtube": "cNkSlz7swXY",
+    "slug": "7390284-darklands-2019",
+    "quality_label": "FullHD",
+    "qualities": ["SD", "HD", "FHD"],
+    "original_title": "Original title placeholder",
+    "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+    "genres": [{
+      "id": 80,
+      "title": "Crime"
+    }, {
+      "id": 18,
+      "title": "Drama"
+    }],
+    "in_production": 0,
+    "date_added": "2026-07-01 23:23:04",
+    "latest_episode_number": null,
+    "latest_season_number": null,
+    "latest_episode_id": null,
+    "latest_episode_air_date": null,
+    "resource_type": "show"
+  }, {
+    "id": 41397,
+    "title": "The Seven Deadly Sins",
+    "description": "The “Seven Deadly Sins”—a group of evil knights who conspired to overthrow the kingdom of Britannia—were said to have been eradicated by the Holy Knights, although some claim that they still live. Ten years later, the Holy Knights have staged a Coup d'état and assassinated the king, becoming the new, tyrannical rulers of the kingdom. Elizabeth, the king's only daughter, sets out on a journey to find the “Seven Deadly Sins,” and to enlist their help in taking back the kingdom.",
+    "year": 2014,
+    "first_air_date": "2014-10-05 00:00:00",
+    "poster": {
+      "w100": "https://lmscript.xyz/images/p/w100/787bf0e9989a839282f34f910bacaa05.webp",
+      "w200": "https://lmscript.xyz/images/p/w200/787bf0e9989a839282f34f910bacaa05.webp",
+      "w300": "https://lmscript.xyz/images/p/w300/787bf0e9989a839282f34f910bacaa05.webp",
+      "w400": "https://lmscript.xyz/images/p/w400/787bf0e9989a839282f34f910bacaa05.webp",
+      "w500": "https://lmscript.xyz/images/p/w500/787bf0e9989a839282f34f910bacaa05.webp",
+      "w750": "https://lmscript.xyz/images/p/w750/787bf0e9989a839282f34f910bacaa05.webp"
+    },
+    "backdrop": {
+      "w342": "https://lmscript.xyz/images/b/w342/ad2981361945e7223086a1f2220156ec.webp",
+      "w780": "https://lmscript.xyz/images/b/w780/ad2981361945e7223086a1f2220156ec.webp",
+      "w1280": "https://lmscript.xyz/images/b/w1280/ad2981361945e7223086a1f2220156ec.webp"
+    },
+    "logo": "",
+    "link": "https://lmscript.xyz/v2/shows/view?id=41397",
+    "original_lang": "ja",
+    "country": "JP",
+    "imdb_id": "tt3909224",
+    "imdb_rating": 7.6,
+    "created_at": "2024-05-23 19:41:26",
+    "updated_at": "2026-04-17 23:23:07",
+    "duration": null,
+    "homepage": "http://www.7-taizai.net",
+    "youtube": "wxcvbL6o55M",
+    "slug": "3909224-the-seven-deadly-sins-2014",
+    "quality_label": "FullHD",
+    "qualities": ["SD", "HD", "FHD"],
+    "original_title": "Original title placeholder",
+    "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+    "genres": [{
+      "id": 10759,
+      "title": "Action & Adventure"
+    }, {
+      "id": 16,
+      "title": "Animation"
+    }, {
+      "id": 10765,
+      "title": "Sci-Fi & Fantasy"
+    }],
+    "in_production": 0,
+    "date_added": "2026-04-17 23:23:07",
+    "latest_episode_number": null,
+    "latest_season_number": null,
+    "latest_episode_id": null,
+    "latest_episode_air_date": null,
+    "resource_type": "show"
+  }],
+  "cast": [{
+    "id": 154817,
+    "hero": "Jason Miller",
+    "photo": [],
+    "photo_with_face": {
+      "w45": "",
+      "w90": "",
+      "w185": ""
+    },
+    "role": "actor",
+    "full_name": "Jason Miller"
+  }],
+  "last-played": null,
+  "in-favorites": false,
+  "in-watch-later": false
+}
+
+--------------------------------------------------------------------------------
+
+https://lmscript.xyz/v2/episodes/view?id=455703&expand=streams,watch-history,subtitles
+
+{
+  "id": 455703,
+  "id_shows": 51119,
+  "air_date": "2010-11-04",
+  "create_at": "2026-09-07 16:52:47",
+  "updated_at": "2026-09-07 16:52:47",
+  "title": "Get the Poison Out",
+  "description": "Bully Andy is such a nightmare, that Jason \"Mayhem\" Miller decides to take matters into his own hands. He gives Andy a well-deserved beatdown. Personally.",
+  "still_path": "",
+  "season": 3,
+  "episode": 1,
+  "streams": {
+    "480p": "https://srv309.galistinter.cfd/aes/0/144c8b3d7753f60b6e48fdcea5382083/ewmW1LhPwo-b5g1aHOOngw/1798227212/storage5/shows/1405819-bully-beatdown-2009/1405819-s3-e1-1788799035/717cce1556da8b4e6915b8cb47c3b9cc.mp4/index.m3u8"
+  },
+  "subtitles": [{
+    "id": 3639809,
+    "language": "English",
+    "iso_code": "en",
+    "source": "adjusted",
+    "url": "https://lmscript.xyz/captions/38/b5/11/38b511c29ccd32cfcc56909f9b0ffef380cdd39320b96d03eb390bb75482af5b.vtt"
+  }, {
+    "id": 6345145,
+    "language": "English",
+    "iso_code": "English",
+    "source": "opensubtitles",
+    "url": "https://lmscript.xyz/captions/38/b5/11/38b511c29ccd32cfcc56909f9b0ffef380cdd39320b96d03eb390bb75482af5b.vtt"
+  }],
+  "watch-history": null
+}
+
+--------------------------------------------------------------------------------
+
+notes:
+======
+
+* "/shows/view?"
+  - slug=1405819-bully-beatdown-2009
+    * taken from pathname of URL for series
+  - expand=related,cast,episodes,last-played,in-favorites,in-watch-later
+    * for my purposes, only the "episodes" field is needed
+
+* "/episodes/view?"
+  - id=455703
+    * ID of a particular episode
+    * obtained from response to "/shows/view?"
+  - expand=streams,watch-history,subtitles
+    * for my purposes, only the "streams" and "subtitles" fields are needed
+  - the format of the response is consistent with API v1 used by the "old site"
+
+--------------------------------------------------------------------------------

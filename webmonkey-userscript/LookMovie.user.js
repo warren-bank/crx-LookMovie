@@ -1,11 +1,10 @@
 // ==UserScript==
 // @name         LookMovie
 // @description  Watch videos in external player.
-// @version      1.1.3
-// @include      /^https?:\/\/(?:[^\.\/]*\.)*(?:lookmovie2\.(?:to|la)|(?:lookmovie|lmplayer|playerwatchlm)\d*\.xyz|[^\.\/]+\.(?:monster|click))\/(?:shows|movies)\/(?:view|play)\/.*$/
-// @include      /^https?:\/\/(?:[^\.\/]*\.)*lookmovie\d*\.xyz\/[sm]\/.*$/
+// @version      2.0.0
+// @include      /^https?:\/\/(?:[^\.\/]*\.)*(?:lookmovie2\.(?:to|la)|lookmovie\.(?:ag|io|site|buzz|click|digital|clinic|download|foundation|fun|fyi|guru|media|mobi|download|com))\/(?:shows|movies)\/(?:view|play)\/.+$/
 // @icon         https://lookmovie2.la/favicon-96x96.png
-// @run-at       document-end
+// @run-at       document-start
 // @grant        unsafeWindow
 // @grant        GM_getUrl
 // @grant        GM_loadUrl
@@ -44,11 +43,6 @@ var user_options = {
     "force_http":                   true,
     "force_https":                  false
   }
-}
-
-var state = {
-  hash:    null,
-  expires: null
 }
 
 // ----------------------------------------------------------------------------- helpers (debugging)
@@ -529,18 +523,15 @@ var download_video_url = function(video_id, is_movie, callback) {
   var url, headers, data, json_callback
 
   url = is_movie
-    ? ('/api/v1/security/movie-access?id_movie='     + video_id + '&id=' + video_id)
-    : ('/api/v1/security/episode-access?id_episode=' + video_id + '&id=' + video_id)
-
-  if (state.hash && state.expires)
-    url += '&hash=' + state.hash + '&expires=' + state.expires
+    ? ('https://lmscript.xyz/v2/movies/view?expand=streams,subtitles&slug=' + video_id)
+    : ('https://lmscript.xyz/v2/episodes/view?expand=streams,subtitles&id=' + video_id)
 
   url     = resolve_url(url)
   headers = null
   data    = null
 
   json_callback = function(json) {
-    if (!json || !(json instanceof Object) || !json.success) return
+    if (!json || !(json instanceof Object)) return
 
     var video_url, video_type, caption_url
 
@@ -566,130 +557,29 @@ var download_video_url = function(video_id, is_movie, callback) {
   download_video_url(58354,  true,  console.log)
  */
 
-// ----------------------------------------------------------------------------- process video page
-
-// ------------------------------------- helper:
-
-var inspect_video_dom = function() {
-  return inspect_video_dom_scripts() || inspect_video_dom_lists()
-}
-
-// ------------------------------------- inline scripts
-
-var inspect_video_dom_scripts = function() {
-  debug_alert('05: begin inspecting scripts')
-
-  var regex, scripts, script, prefix, json, videos
-
-  regex = {
-    whitespace: /[\r\n\t]+/g,
-    json:       /^[^\{]*(\{.*\})[^\}]*$/
-  }
-
-  scripts = unsafeWindow.document.querySelectorAll('script:not([src])')
-  for (var i=0; i < scripts.length; i++) {
-    script = scripts[i]
-    script = script.innerText.trim()
-
-    debug_alert('06: ' + script.substring(0, 200))
-
-    prefix = "window['movie_storage']"
-    if (script.substring(0, prefix.length) === prefix) {
-      script = script.substring(prefix.length, script.length)
-      script = script.replace(regex.whitespace, ' ')
-
-      try {
-        json = script.replace(regex.json, '$1')
-        json = eval('(' + json + ')')
-
-        if (!json || !(json instanceof Object) || !json.id_movie) throw ''
-
-        videos = {
-          movie: {
-            id_movie: json.id_movie
-          }
-        }
-
-        state.hash    = json.hash    || ''
-        state.expires = json.expires || ''
-      }
-      catch(e) {
-        videos = null
-      }
-
-      return videos
-    }
-
-    prefix = "window['show_storage']"
-    if (script.substring(0, prefix.length) === prefix) {
-      script = script.substring(prefix.length, script.length)
-      script = script.replace(regex.whitespace, ' ')
-
-      try {
-        json = script.replace(regex.json, '$1')
-        json = eval('(' + json + ')')
-
-        if (!json || !(json instanceof Object) || !Array.isArray(json.seasons) || !json.seasons.length) throw ''
-
-        videos = {
-          title:    json.title,
-          episodes: json.seasons
-        }
-
-        state.hash    = json.hash    || ''
-        state.expires = json.expires || ''
-      }
-      catch(e) {
-        videos = null
-      }
-
-      return videos
-    }
-  }
-
-  return null
-}
-
-// ------------------------------------- lists
-
-var inspect_video_dom_lists = function() {
-  debug_alert('07: begin inspecting DOM lists')
-
-  var items, videos, title, video
-
-  items = unsafeWindow.document.querySelectorAll('li[data-id-episode]')
-  if (!items || !items.length) return null
-
-  videos = {
-    title:    null,
-    episodes: []
-  }
-
-  title = unsafeWindow.document.querySelector('.show__title')
-  title = title ? title.innerText : ''
-  videos.title = title
-
-  for (var i=0; i < items.length; i++) {
-    title = items[i].querySelector('.episodes__title')
-    title = title ? title.innerText : ''
-
-    video = {
-      id_episode: items[i].getAttribute('data-id-episode'),
-      season:     items[i].getAttribute('data-season'),
-      episode:    items[i].getAttribute('data-episode'),
-      title:      title
-    }
-
-    videos.episodes.push(video)
-  }
-
-  return videos
-}
-
 // -------------------------------------
 
 var process_video = function(video_id, is_movie) {
   download_video_url(video_id, is_movie, process_video_url)
+}
+
+// ----------------------------------------------------------------------------- download list of episodes in series
+
+var download_episodes = function(slug, callback) {
+  if (!slug)
+    return
+  if (!callback || (typeof callback !== 'function'))
+    return
+
+  var url, headers, data, json_callback
+
+  url = ('https://lmscript.xyz/v2/shows/view?expand=episodes&slug=' + slug)
+
+  url     = resolve_url(url)
+  headers = null
+  data    = null
+
+  download_json(url, headers, data, callback)
 }
 
 // ----------------------------------------------------------------------------- rewrite DOM to display all available full-episodes for show
@@ -701,7 +591,8 @@ var strings = {
   "button_start_video":             "Start Video",
   "button_unavailable_video":       "Video Is Not Available",
   "episode_labels": {
-    "title":                        "title:"
+    "title":                        "title:",
+    "description":                  "description:"
   }
 }
 
@@ -761,6 +652,10 @@ var reinitialize_dom = function() {
       '<style>',
 
       // --------------------------------------------------- CSS: global
+
+      'html, body {',
+      '  overflow: auto !important;',
+      '}',
 
       'body {',
       '  background-color: #fff !important;',
@@ -1031,6 +926,9 @@ var make_episode_listitem_html = function(video) {
   if (title.length)
     append_tr([strings.episode_labels.title, title.join(': ')])
 
+  if (video.description)
+    append_tr([strings.episode_labels.description, video.description])
+
   var html = ['<table>' + tr.join("\n") + '</table>']
 
   return '<li x-episode-id="' + video.id + '">' + html.join("\n") + '</li>'
@@ -1084,7 +982,7 @@ var add_episode_div_buttons = function(episodes_div) {
 
 // -------------------------------------
 
-var display_episodes = function(episodes, series_title) {
+var display_episodes = function(episodes, series_data) {
   var episodes_div, html
 
   reinitialize_dom()
@@ -1093,8 +991,11 @@ var display_episodes = function(episodes, series_title) {
   if (!episodes_div) return
 
   html = []
-  if (series_title) {
-    html.push('<h2>' + series_title + '</h2>')
+  if (series_data) {
+    if (series_data.title)
+      html.push('<h2>' + series_data.title + '</h2>')
+    if (series_data.description)
+      html.push('<h3>' + series_data.description + '</h3>')
   }
   html.push('<ul>' + episodes.map(make_episode_listitem_html).join("\n") + '</ul>')
   episodes_div.innerHTML = html.join("\n")
@@ -1106,96 +1007,83 @@ var display_episodes = function(episodes, series_title) {
 
 // -------------------------------------
 
-var process_episodes = function(episodes, series_title) {
-  // optionally: sort episodes in ascending chronological order
+var process_episodes = function(episodes, series_data) {
+  // sort episodes in ascending chronological order
+  episodes.sort(function(video_a, video_b){
+    var season_a, season_b, episode_a, episode_b, air_date_a, air_date_b
+
+    season_a = video_a.season
+    season_b = video_b.season
+    if ((typeof season_a === 'number') && (typeof season_b === 'number') && (season_a !== season_b)) return (season_a - season_b)
+
+    episode_a = video_a.episode
+    episode_b = video_b.episode
+    if ((typeof episode_a === 'number') && (typeof episode_b === 'number')) return (episode_a - episode_b)
+
+    air_date_a = video_a.air_date
+    air_date_b = video_b.air_date
+    if (air_date_a && air_date_b) return ((air_date_a < air_date_b) ? -1 : ((air_date_a > air_date_b) ? 1 : 0))
+
+    return 0
+  })
+
+  // optionally: sort episodes in descending chronological order
   if (user_options.common.sort_newest_first) {
     episodes.reverse()
   }
 
-  // rename video attributes
-  episodes = episodes.map(function(video) {
-    return {
-      id:           video.id_episode,
-      season:       (video.season  ? parseInt(video.season,  10) : 0),
-      episode:      (video.episode ? parseInt(video.episode, 10) : 0),
-      title:        video.title
-    }
+  display_episodes(episodes, series_data)
+}
+
+var process_episodes_data = function(data) {
+  var episodes, series_data
+
+  episodes = data.episodes
+  series_data = {
+    title:       data.title,
+    description: data.description
+  }
+
+  if (!episodes) return
+
+  // validate episodes
+  episodes = episodes.filter(function(video){
+    return (video && (video instanceof Object) && video.id)
   })
 
-  display_episodes(episodes, series_title)
+  if (!episodes.length) return
+
+  if (episodes.length === 1)
+    process_video(episodes[0].id, false)
+  else
+    process_episodes(episodes, series_data)
 }
 
 // ----------------------------------------------------------------------------- bootstrap
 
-var redirect_to_video_page = function() {
-  var el, url
-
-  if (user_options.common.redirect_to_video_page) {
-    el = unsafeWindow.document.querySelector('a[href] > i.big-play')
-
-    if (el) {
-      el  = el.parentNode
-      url = el.getAttribute('href').trim()
-      url = resolve_url(url)
-
-      debug_alert('03: redirecting to video')
-      redirect_to_url(url)
-      return true
-    }
-  }
-
-  debug_alert('03: NOT redirecting to video')
-  return false
-}
-
-// -------------------------------------
-
-var is_video_page = function() {
-  var pathname, is_video_page
-
-  pathname = unsafeWindow.location.pathname
-  is_video_page = (pathname.indexOf('/view/') === -1)
-
-  return is_video_page
-}
-
-// -------------------------------------
-
 var init = function() {
-  debug_alert('04: begin init')
+  var url_pathname_regex = /^\/(shows|movies)\/(view|play)\/(.+)$/
+  var matches = url_pathname_regex.exec(unsafeWindow.location.pathname)
+  var url_data
 
-  if (!is_video_page()) return
+  if (matches) {
+    url_data = {
+      is_movie:      (matches[1] === 'movies'),
+      is_video_page: (matches[2] === 'play'),
+      slug: matches[3]
+    }
 
-  var videos, video, is_movie
-
-  videos = inspect_video_dom()
-
-  debug_alert('08: videos found =' + unsafeWindow.JSON.stringify(videos))
-
-  if (!videos || !(videos instanceof Object)) return
-
-  if (videos.movie instanceof Object) {
-    video = videos.movie
-
-    if (video.id_movie) {
-      is_movie = true
-      process_video(video.id_movie, is_movie)
+    if (!url_data.is_video_page && user_options.common.redirect_to_video_page) {
+      redirect_to_url(
+        unsafeWindow.location.href.replace('/view/', '/play/')
+      )
       return
     }
-  }
 
-  if (Array.isArray(videos.episodes) && videos.episodes.length) {
-    if (videos.episodes.length === 1) {
-      video = videos.episodes[0]
-
-      if ((video instanceof Object) && video.id_episode) {
-        is_movie = false
-        process_video(video.id_episode, is_movie)
-        return
-      }
-    }
-
-    process_episodes(videos.episodes, videos.title)
+    if (url_data.is_movie)
+      process_video(url_data.slug, true)
+    else
+      download_episodes(url_data.slug, process_episodes_data)
   }
 }
 
@@ -1234,7 +1122,7 @@ debug_alert('01: pre-init')
 
 if (should_init()) {
   debug_alert('02: will init')
-  redirect_to_video_page() || init()
+  init()
 }
 
 // -----------------------------------------------------------------------------

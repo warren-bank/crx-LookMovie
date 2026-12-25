@@ -1,0 +1,206 @@
+--------------------------------------------------------------------------------
+
+https://www.lookmovie2.to/movies/view/0085475-eddie-and-the-cruisers-1983
+https://www.lookmovie2.to/movies/play/0085475-eddie-and-the-cruisers-1983
+
+notes:
+======
+* the "/view/" page is informative, and has a "Play now" button
+* clicking this button links to the "/play/" page
+
+--------------------------------------------------------------------------------
+
+interesting network requests in devtools:
+=========================================
+
+https://lmscript.xyz/v2/movies/view?slug=0085475-eddie-and-the-cruisers-1983&expand=related,cast,in-favorites,in-watch-later
+
+https://lmscript.xyz/v2/movies/view?slug=0085475-eddie-and-the-cruisers-1983&expand=streams,subtitles,watch-history
+
+--------------------------------------------------------------------------------
+
+https://lmscript.xyz/v2/movies/view?slug=0085475-eddie-and-the-cruisers-1983&expand=streams,subtitles,watch-history
+
+{
+  "id": 105115,
+  "slug": "0085475-eddie-and-the-cruisers-1983",
+  "year": 1983,
+  "title": "Eddie and the Cruisers",
+  "description": "A television newswoman picks up the story of a 1960s rock band whose long-lost leader - Eddie Wilson - may still be alive, while searching for the missing tapes of the band's never-released album.",
+  "duration": 95,
+  "imdb_rating": 6.9,
+  "backdrop": [],
+  "logo": "",
+  "qualities": ["SD", "HD", "FHD"],
+  "original_title": "Original title placeholder",
+  "subtitles_languages": ["English", "French", "Spanish", "Hebrew", "Dutch", "Russian", "Polish"],
+  "homepage": "https://www.mgm.com/#/our-titles/582/Eddie-and-the-Cruisers/",
+  "budget": null,
+  "tagline": "Rebel. Rocker. Lover. Idol. Vanished.",
+  "poster": {
+    "w100": "https://lmscript.xyz/images/p/w100/9fda6c8eab6a1fd5047987ecbacf68d0.webp",
+    "w200": "https://lmscript.xyz/images/p/w200/9fda6c8eab6a1fd5047987ecbacf68d0.webp",
+    "w300": "https://lmscript.xyz/images/p/w300/9fda6c8eab6a1fd5047987ecbacf68d0.webp",
+    "w400": "https://lmscript.xyz/images/p/w400/9fda6c8eab6a1fd5047987ecbacf68d0.webp",
+    "w500": "https://lmscript.xyz/images/p/w500/9fda6c8eab6a1fd5047987ecbacf68d0.webp",
+    "w750": "https://lmscript.xyz/images/p/w750/9fda6c8eab6a1fd5047987ecbacf68d0.webp"
+  },
+  "link": "https://lmscript.xyz/v2/movies/view?id=105115",
+  "date_added": "2021-05-26 13:03:08",
+  "youtube": "1nXj8RkP7xQ",
+  "quality_label": "FullHD",
+  "has_hash": 1,
+  "priority": 0,
+  "created_at": "2022-06-20 13:59:12",
+  "updated_at": "2026-10-28 13:14:34",
+  "genres": [{
+    "id": "18",
+    "title": "Drama"
+  }, {
+    "id": "9648",
+    "title": "Mystery"
+  }, {
+    "id": "10402",
+    "title": "Music"
+  }],
+  "original_lang": "English",
+  "country": "USA",
+  "release_date": "1983-09-23 00:00:00",
+  "imdb_id": "tt0085475",
+  "resource_type": "movie",
+  "streams": {
+    "1080p": "https://srv310.galistinter.cfd/aes/0/144c8b3d7753f60b6e48fdcea5382083/5a0rCQAFCcOT6ZnG4e_JmA/1798230808/storage4/movies/0085475-eddie-and-the-cruisers-1983-1622031408/e4446af9fc06217a948b06afd82b6009.mp4/index.m3u8",
+    "720p": "https://srv310.galistinter.cfd/aes/0/144c8b3d7753f60b6e48fdcea5382083/RKd70zYpddKoHjmj8UF3aw/1798230808/storage4/movies/0085475-eddie-and-the-cruisers-1983-1622031408/8e8584683032f53e79e1ea479b3ed41a.mp4/index.m3u8",
+    "480p": "https://srv310.galistinter.cfd/aes/0/144c8b3d7753f60b6e48fdcea5382083/ByvtBMl006RtBJG_dAZHLQ/1798230808/storage4/movies/0085475-eddie-and-the-cruisers-1983-1622031408/c470a5daff0f1cb7cc579c2bd5cb4709.mp4/index.m3u8"
+  },
+  "subtitles": [{
+    "id": 81013,
+    "language": "Bosnian",
+    "iso_code": "bs",
+    "source": "adjusted",
+    "url": "https://lmscript.xyz/captions/2b/53/ca/2b53ca53be7a1a65a4fbd5dfe9f33aaf90a6e358223a71550c08c710b27c242b.vtt"
+  }, {
+    "id": 81015,
+    "language": "Spanish",
+    "iso_code": "es",
+    "source": "adjusted",
+    "url": "https://lmscript.xyz/captions/e6/71/73/e671730d8ecf8e604aada1709ffb8fbbf2027f45f2afbae7016a62a20644d0dc.vtt"
+  }, {
+    "id": 4817009,
+    "language": "English",
+    "iso_code": "en",
+    "source": "opensubtitles",
+    "url": "https://lmscript.xyz/captions/f4/a0/47/f4a047df97001f00a87831474825a82010aa7722d0ec824f6d412b1fc96a614c.vtt"
+  }, {
+    "id": 4817011,
+    "language": "Portuguese (BR)",
+    "iso_code": "pt-br",
+    "source": "opensubtitles",
+    "url": "https://lmscript.xyz/captions/f4/02/71/f40271884c9d2b8a31c56cee0e503767caeebffd97c22d7eeb966c048cfd5065.vtt"
+  }, {
+    "id": 11803639,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/11803639.vtt"
+  }, {
+    "id": 11803640,
+    "language": "pt-BR",
+    "source": "external",
+    "iso_code": "pt-BR",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/11803640.vtt"
+  }, {
+    "id": 8900436,
+    "language": "Swedish",
+    "source": "external",
+    "iso_code": "sv",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/8900436.vtt"
+  }, {
+    "id": 8705276,
+    "language": "pt-BR",
+    "source": "external",
+    "iso_code": "pt-BR",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/8705276.vtt"
+  }, {
+    "id": 7144126,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/7144126.vtt"
+  }, {
+    "id": 3815334,
+    "language": "pt-BR",
+    "source": "external",
+    "iso_code": "pt-BR",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815334.vtt"
+  }, {
+    "id": 3815322,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815322.vtt"
+  }, {
+    "id": 3815312,
+    "language": "Polish",
+    "source": "external",
+    "iso_code": "pl",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815312.vtt"
+  }, {
+    "id": 3815304,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815304.vtt"
+  }, {
+    "id": 3815295,
+    "language": "Bosnian",
+    "source": "external",
+    "iso_code": "bs",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815295.vtt"
+  }, {
+    "id": 3815281,
+    "language": "Serbian",
+    "source": "external",
+    "iso_code": "sr",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815281.vtt"
+  }, {
+    "id": 3815270,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815270.vtt"
+  }, {
+    "id": 3815260,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815260.vtt"
+  }, {
+    "id": 3815250,
+    "language": "English",
+    "source": "external",
+    "iso_code": "en",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815250.vtt"
+  }, {
+    "id": 3815238,
+    "language": "Spanish",
+    "source": "external",
+    "iso_code": "es",
+    "url": "https://lmscript.xyz/v2/open-subtitles/file/3815238.vtt"
+  }],
+  "watch-history": null
+}
+
+--------------------------------------------------------------------------------
+
+notes:
+======
+
+* "/movies/view?"
+  - slug=0085475-eddie-and-the-cruisers-1983
+    * taken from pathname of URL for movie
+  - expand=streams,subtitles,watch-history
+    * for my purposes, only the "streams" and "subtitles" fields are needed
+  - the format of the response is consistent with API v1 used by the "old site"
+
+--------------------------------------------------------------------------------
