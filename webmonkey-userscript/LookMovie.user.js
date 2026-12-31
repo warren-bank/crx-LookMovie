@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         LookMovie
 // @description  Watch videos in external player.
-// @version      2.0.0
-// @include      /^https?:\/\/(?:[^\.\/]*\.)*(?:lookmovie2\.(?:to|la)|lookmovie\.(?:ag|io|site|buzz|click|digital|clinic|download|foundation|fun|fyi|guru|media|mobi|download|com))\/(?:shows|movies)\/(?:view|play)\/.+$/
+// @version      2.0.1
+// @include      /^https?:\/\/(?:[^\.\/]*\.)*(?:lookmovie2\.(?:to|la)|lookmovie\.(?:ag|io|site|buzz|click|digital|clinic|download|foundation|fun|fyi|guru|media|mobi|download|com))\/(?:episode|shows|movies)\/(?:view|play)\/.+$/
 // @icon         https://lookmovie2.la/favicon-96x96.png
 // @run-at       document-start
 // @grant        unsafeWindow
@@ -24,6 +24,7 @@
 var user_options = {
   "common": {
     "show_debug_alerts":            false,
+    "redirect_to_shows_page":       true,
     "redirect_to_video_page":       true,
     "sort_newest_first":            true,
     "filters": {
@@ -1062,15 +1063,23 @@ var process_episodes_data = function(data) {
 // ----------------------------------------------------------------------------- bootstrap
 
 var init = function() {
-  var url_pathname_regex = /^\/(shows|movies)\/(view|play)\/(.+)$/
+  var url_pathname_regex = /^\/(episode|shows|movies)\/(view|play)\/(.+)$/
   var matches = url_pathname_regex.exec(unsafeWindow.location.pathname)
   var url_data
 
   if (matches) {
     url_data = {
+      is_episode:    (matches[1] === 'episode'),
       is_movie:      (matches[1] === 'movies'),
       is_video_page: (matches[2] === 'play'),
       slug: matches[3]
+    }
+
+    if (url_data.is_episode && user_options.common.redirect_to_shows_page) {
+      redirect_to_url(
+        unsafeWindow.location.href.replace('/episode/', '/shows/')
+      )
+      return
     }
 
     if (!url_data.is_video_page && user_options.common.redirect_to_video_page) {
